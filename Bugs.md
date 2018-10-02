@@ -55,3 +55,32 @@ Fix: Instantiate a SeaGrid Object as EnemyGrid before using it.
 ### AIPlayer.cs:
 1. No implementation of methods.<br/>
 Fix: Implements GenerateCoords() and ProcessShot() to be used by children classes.
+
+### BattleShipsGame.cs:
+1. _players() method is undefined.<br/>
+Fix: Create a _players method.
+
+### DeploymentController.cs:
+1. Direction type and ShipName type could not be found.<br/>
+Fix: Add battleship namespace at the top so that the class can have access to them.
+
+2. AddNewState() does not existed in the current context.<br/>
+Fix: The method should be called from GameController.
+
+3. Object reference is required for _currentDirection.<br/>
+Fix: declare _currentDirection as static variable.
+
+4. HumanPlayer does not exist in the current context.<br/>
+Fix: instantiate a Player object called HumanPlayer as static.
+
+5. EndDeployment does not existed in the current context.<br/>
+Fix: Append GameController before the method.
+
+6. Convert does not existed in the current context.<br/>
+Fix: Add using System at the top.
+
+7. Enum does not existed in the current context.<br/>
+Fix: add using system at the top of the code.
+
+8. Int does not existed in the current context.<br/>
+Fix: Change Int(sn) to Convert.toInt32(sn).
