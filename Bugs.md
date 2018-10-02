@@ -84,3 +84,54 @@ Fix: add using system at the top of the code.
 
 8. Int does not existed in the current context.<br/>
 Fix: Change Int(sn) to Convert.toInt32(sn).
+
+### EndingGameController.cs:
+1. ReadHighScore() does not exist in the current context.<br/>
+Fix: Call the ReadHighScore() fro the HighScoreController class;
+
+2. EndCurrentState() does not exist in the current context.<br/>
+Fix: Append GameController before the method.
+
+### GameController.cs:
+1. BattleShipsGame, Player, AIPlayer, AIOption does not exist in the current context.<br/>
+Fix: Add using Battleship; at the top.
+
+2. Namespace name Stack<> could not be found.<br/>
+Fix: Add in System.Collections.Generic; at the top of the code.
+
+3. An object reference is required for _human.<br/>
+Fix: Declare Player type before creating _human.
+
+### GameLogic.cs:
+1. The name ‘FreeResources’ does not exist in the current context.<br/>
+Fix: Call FreeResources() from GameResouces class.
+
+### GameResources.cs:
+1. Bug: SwinGameSDK is not installed.<br/>
+Fix: Install SwinGameSDK.
+
+
+### HighScoreController:
+1. The type or namespace name ‘List<>’ could not be found.<br/>
+Fix: include using ‘System.Collections.Generic’; to the top of the class.
+
+2. The name ‘Convert’ does not exist in the current context.<br/>
+Fix: include using System; to the top;
+
+3. EndCurrentState does not exist in the current context.<br/>
+Fix: EndCurrentState() should be called from GameController.
+
+### ISeaGrid.cs:
+1. ISeaFrid.Width must have at least one accessor.<br/>
+Fix: add get into Width;
+
+2. Lack of readonly Height and readonly ShipKilled.<br/>
+Fix: create getter for Height and ShipKilled property.
+
+### MenuController.cs
+1. EndCurrentState, StartGame, AddNewState, SetDifficulty does not exist in the current context.<br/>
+Fix: Append GameController to them.
+
+2. AIOption does not exist in the current context.<br/>
+Fix: add using Battleship; at the top.
+
