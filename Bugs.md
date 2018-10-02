@@ -1,9 +1,11 @@
-# General bugs:
+### General bugs:
 1. SwinGameSDK is not installed.
+
 Fix: Install SwinGameSDK.
 
-# AIHardPlayer.cs:
+### AIHardPlayer.cs:
 1. Location class could not be found.
+
 Fix: Create Location class.
 
 2. Namespace Stack<> and List<> could not be found.
@@ -27,7 +29,7 @@ Fix: Pass the parameters with reference by appending ‘ref’ keyword before it
 8. _Random is not defined.
 Fix: Instantiate a Random object named as _Random.
 
-# AIMediumPlayer.cs:
+### AIMediumPlayer.cs:
 1. Namespace Stack<> could not be found.
 Fix: Add in System.Collections.Generic.
 
@@ -52,6 +54,6 @@ Fix: Instantiate a Random object named as _Random.
 8. EnemyGrid is not defined.
 Fix: Instantiate a SeaGrid Object as EnemyGrid before using it.
 
-# AIPlayer.cs:
+### AIPlayer.cs:
 1. No implementation of methods.
 Fix: Implements GenerateCoords() and ProcessShot() to be used by children classes.
