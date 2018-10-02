@@ -5,11 +5,11 @@ In this program, all the necessary entity that played a role in the game is plac
 ### 1.	DeploymentController.cs
 DeploymentController will be responsible in controls the players action in deployment state. When player click escape, it will move player menu. During the deployment state, the player can adjust the direction of the ship using up, down, left, right key. Player can select which ship can be placed using left mouse click. Next, player can deploy the ship on the grid by clicking any tile that is free and can fit the current selected ship. 
 ### 2.	DiscoveryController.cs
-This file is mainly handling the battle phase system of this game. The player can attack a location if mouse over. 
+This file is mainly handling the battle phase system of this game. The player can attack a location if mouse click a location. 
 ### 3.	EndingGameController.cs
-This file is responsible for the ending game screen, showing the win / lose state.
+This file is responsible for the ending game screen, showing the win / lose state, then direct player to the high score state.
 ### 4.	GameController.cs
-This file is responsible for starting the game, create player and AI opponent objects, ending the game, managing the grid and make changes accordingly, displaying which turn it is at the moment, handling the user input during the state of the game. It will also display necessary graphic and create sounds.
+This file is responsible for starting the game, create player and AI opponent objects, ending the game, managing the grid and make changes accordingly, displaying which turn it is at the moment, handling the user input during the state of the game. It will also display necessary graphic and create sounds such as when the player hit or miss2.
 ### 5.	GameLogic.cs
 Responsible in starting the graphic window, and then start game looping until a close is requested.
 ### 6.	GameResources.cs
@@ -17,14 +17,14 @@ This file is responsible for storing, creating and freeing the game resources su
 ### 7.	GameState.cs
 This file is the enumeration file that contains ViewingMainMenu, ViewingGameMenu, ViewingHighScores, AlteringSettings, Deploying, Discovering, EndingGame, Quitting.
 ### 8.	HighScoreController.cs
-This file is responsible for loading the stores from file and display it on the screen. Other than that, it also saves high scores into the particular file. 
+This file is responsible for loading the stores from file and display it on the screen. Other than that, it also saves high scores into the particular file. The logic behind calculating and comparing the high scores is also done here.
 ### 9.	MenuController.cs
 Handling the drawing and user interactions from the menus in the game. Direct user to the state where selected option stated.
 ### 10.	UtilityFunctions.cs
 UtilityFunctions helps encapsulate necessary functions into lesser amount of methods to be used in the program.
 ## Inside Model Folder
 ### 1.	AIHardPlayer.cs
-AIHardPlayer inherits the AIPlayer. It contains the declaration of Target class, which can be used to find the source of a shot target. The difference between AIHardPlayer and AIMedium player is that it will know the directions of ships once it found 2 ship tiles. It will try to hit the tiles around the tiles that have been hit. Else, it will do what the AIMediumPlayer is capable of. 
+AIHardPlayer inherits the AIPlayer. It contains the declaration of Target class, which can be used to find the source of a shot target. The difference between AIHardPlayer and AIMedium player is that it will know the directions of ships once it found 2 of the ship tiles. It will try to hit the tiles around the tiles that have been hit. Else, it will do what the AIMediumPlayer is capable of. 
 ### 2.	AIMediumPlayer.cs
 AIMediumPlayer class inherits AIPlayer class. It will generate random coordinates and then shoot at the coordinates. It will try to track and destroy the ship that has just been hit.
 ### 3.	AIOption.cs
