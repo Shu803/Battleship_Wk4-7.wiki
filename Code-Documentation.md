@@ -1,6 +1,6 @@
 # Battleship Code Documentation
 
-In this program, all the necessary entity that played a role in the game is placed inside the Model folder. While for most of the interactions logics between each of the models, will be written in the src folder, which is one file higher than Model folder.
+In this program, all the necessary entity that played a role in the game is placed inside the <b>Model</b> folder. While for most of the interactions logics between each of the models, will be written in the <b>src</b> folder, which is one file higher than Model folder.
 ## Inside src Folder: 
 ### 1.	DeploymentController.cs
 DeploymentController will be responsible in controls the players action in deployment state. When player click escape, it will move player menu. During the deployment state, the player can adjust the direction of the ship using up, down, left, right key. Player can select which ship can be placed using left mouse click. Next, player can deploy the ship on the grid by clicking any tile that is free and can fit the current selected ship. 
