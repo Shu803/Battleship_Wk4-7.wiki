@@ -135,3 +135,38 @@ Fix: Append GameController to them.
 2. AIOption does not exist in the current context.<br/>
 Fix: add using Battleship; at the top.
 
+### Player.cs:
+1. Namespace Dictionary<> could not be found.<br/>
+Fix: add using System.Collections.Generic; at the top.
+
+2. An object of a type convertible to ‘bool’ is required for IsDestroyed.<br/>
+Fix: Return a Boolean value based on condition.
+
+3. The ‘name’ does not exist in the current context.<br/>
+Fix: Instantiate name variable with ShipName type before using it.
+
+4. Namespace name ‘List<>’ could not be found.<br/>
+Fix: Add using System.Collections.Generic; before the class.
+
+### SeaGrid.cs:
+1. The type or namespace name ‘Dictionary<>’ could not be found.<br/>
+Fix: add using System.Collections.Generic; at the top;
+
+### SeaGridAdapter.cs:
+1. Namespace name ‘List<>’ could not be found.<br/>
+Fix: Add using System.Collections.Generic; before the class.
+
+2. ‘SeaGridAdapter’ does not implement member ‘ISeaGrid.Width’.<br/>
+Fix: Implement the ISeaGrid.Width in the class.
+
+### Ship.cs:
+1. Namespace name ‘List<>’ could not be found.<br/>
+Fix: added using System.Collections.Generic; to the top.
+
+2. An object of a type convertible to ‘bool’ is required for IsDestroyed.<br/>
+Fix: check the condition and return a Boolean value accordingly.
+
+### Tile.cs:
+1. Cannot implicitly covert type ‘Battleship.Ship’ to ‘bool’.<br/>
+Fix: change value to value != null;
+
