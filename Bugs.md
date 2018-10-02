@@ -1,11 +1,9 @@
 ### General bugs:
-1. SwinGameSDK is not installed.
-
+1. SwinGameSDK is not installed.<br/>
 Fix: Install SwinGameSDK.
 
 ### AIHardPlayer.cs:
-1. Location class could not be found.
-
+1. Location class could not be found.<br/>
 Fix: Create Location class.
 
 2. Namespace Stack<> and List<> could not be found.
